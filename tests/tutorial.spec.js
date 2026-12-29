@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 import abp from "../abp.cjs";
 
 // Example on an external demo (not the application under test): registration and login with the
-// administrator credentials of the repository's .env.
+// administrator credentials of the repository's .env.sesion.
 const DEMO_URL = "https://angular-6-registration-login-example.stackblitz.io";
 const [firstName, ...lastName] = abp.ABP_ADMIN_NAME.split(" ");
 const username = abp.ABP_ADMIN_EMAIL;
